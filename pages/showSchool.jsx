@@ -30,8 +30,8 @@ export default function ShowSchools() {
             />
             <h3 className="text-xl font-semibold">{school.name}</h3>
             <p className="text-gray-600">{school.address}, {school.city}, {school.state}</p>
-            <p className="text-gray-800 mt-1">📞 {school.contact}</p>
-            <p className="text-gray-800">📧 {school.email_id}</p>
+            <p className="text-gray-800 mt-1">📞 {school.phone}</p>
+            <p className="text-gray-800">📧 {school.email}</p>
           </div>
         ))}
       </div>
